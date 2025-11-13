@@ -1,0 +1,103 @@
+$primary: white;
+$primary-black: black;
+$secondary:#C9C9C9;
+$cta: #C146E3;
+$corner-radius: 16px;
+
+@mixin font-regular(){
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 155%;
+}
+@mixin font-medium(){
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 155%;
+    font-weight: bolder;
+}
+@mixin font-bold(){
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 155%;
+    font-weight: bold;
+}
+
+
+body{
+    background-color: $primary;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    @include font-regular;
+
+}
+.container{
+    height: 450px;
+    width: 300px;
+    border-radius: $corner-radius;
+    border: 2px solid $primary-black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 15px;
+}
+.top{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+
+    .title{
+        font-size: 24px;
+        @include font-bold;
+    }
+    .navigation a{
+        text-decoration: none;
+        color: $primary-black;
+        font-size: 18px;
+        margin: 12px;
+    }
+}
+.mid{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    input{
+        border-radius: $corner-radius;
+        height: 25px;
+        width: 250px;
+        border: 2px black solid;
+        padding-left: 30px;
+    }
+    .email{
+        display: flex;
+        align-items: center;
+    }
+      .password{
+        display: flex;
+        align-items: center;
+    }
+    .forms{
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        justify-content: center;
+        align-items: center;
+
+        img{
+            position: absolute;
+            left: 622px;
+        }
+    }
+    .input-btn button{
+        padding: 8px 16px;
+        background-color: $cta;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        color: white;
+        @include font-medium()
+    }
+}
+

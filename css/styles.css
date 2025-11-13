@@ -1,0 +1,84 @@
+body {
+  background-color: white;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 155%;
+}
+
+.container {
+  height: 450px;
+  width: 300px;
+  border-radius: 16px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 15px;
+}
+
+.top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+.top .title {
+  font-size: 24px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 155%;
+  font-weight: bold;
+}
+.top .navigation a {
+  text-decoration: none;
+  color: black;
+  font-size: 18px;
+  margin: 12px;
+}
+
+.mid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.mid input {
+  border-radius: 16px;
+  height: 25px;
+  width: 250px;
+  border: 2px black solid;
+  padding-left: 30px;
+}
+.mid .email {
+  display: flex;
+  align-items: center;
+}
+.mid .password {
+  display: flex;
+  align-items: center;
+}
+.mid .forms {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+.mid .forms img {
+  position: absolute;
+  left: 622px;
+}
+.mid .input-btn button {
+  padding: 8px 16px;
+  background-color: #C146E3;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 155%;
+  font-weight: bolder;
+}/*# sourceMappingURL=styles.css.map */
